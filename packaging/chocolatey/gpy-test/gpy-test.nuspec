@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <metadata>
+    <id>gpy-test</id>
+    <version>0.0.0</version>
+    <title>gpy-test</title>
+    <description>Sandbox CLI for dogfooding go-package-yourself.</description>
+    <authors>Unknown</authors>
+    <owners>Unknown</owners>
+    <licenseUrl>https://opensource.org/licenses/MIT</licenseUrl>
+    <projectUrl>https://github.com/Tillman32/gpy-test</projectUrl>
+    <packageSourceUrl>https://github.com/Tillman32/gpy-test/releases</packageSourceUrl>
+    <tags>cli tool package-manager</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

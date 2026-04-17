@@ -1,0 +1,22 @@
+{
+  "bin": {
+    "gpy-test": "index.js"
+  },
+  "description": "Sandbox CLI for dogfooding go-package-yourself.",
+  "engines": {
+    "node": "\u003e=18"
+  },
+  "homepage": "https://github.com/Tillman32/gpy-test",
+  "license": "MIT",
+  "main": "index.js",
+  "name": "gpy-test",
+  "preferGlobal": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tillman32/gpy-test"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "version": "{{VERSION}}"
+}

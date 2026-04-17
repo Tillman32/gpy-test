@@ -1,0 +1,46 @@
+schemaVersion: 1
+
+project:
+  name: gpy-test
+  repo: Tillman32/gpy-test
+  description: Sandbox CLI for dogfooding go-package-yourself.
+  homepage: https://github.com/Tillman32/gpy-test
+  license: MIT
+
+go:
+  main: ./cmd/gpy-test
+
+release:
+  tagTemplate: v{{version}}
+  archive:
+    nameTemplate: "{{name}}_{{version}}_{{os}}_{{arch}}"
+    binPathInArchive: "bin/{{name}}"
+    format:
+      default: tar.gz
+      windows: zip
+  checksums:
+    file: checksums.txt
+    algorithm: sha256
+    format: goreleaser
+
+packages:
+  npm:
+    enabled: true
+    packageName: gpy-test
+    binName: gpy-test
+    nodeEngines: ">=18"
+  homebrew:
+    enabled: true
+    tap: Tillman32/homebrew-gpy-test
+    folderName: gpy-test
+  chocolatey:
+    enabled: true
+    packageName: gpy-test
+
+github:
+  workflows:
+    enabled: true
+    paths:
+      - "**/*.go"
+      - go.mod
+      - gpy.yaml
